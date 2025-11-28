@@ -10,7 +10,7 @@ int main() {
     cout << "Enter second number: ";
     cin >> b;
     
-    sum = a + b;
+    sum = a + b + 1; 
     
     cout << "Sum: " << sum << endl;
     
